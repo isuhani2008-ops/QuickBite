@@ -1,0 +1,19 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+section {
+  scroll-margin-top: 85px;
+}
+
+input,
+textarea {
+  color: #30231d;
+}
+
+::placeholder {
+  color: #a18e80;
+  opacity: 1;
+}

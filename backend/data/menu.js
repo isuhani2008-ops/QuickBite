@@ -1,0 +1,48 @@
+
+const menu = [
+  { id: 1, name: "Classic French Fries", price: 60, image: "/images/food/frenchfries.jpg" },
+  { id: 2, name: "Crispy Veg Burger", price: 99, image: "/images/food/Veg-Burger-Cover-Image.jpg" },
+  { id: 3, name: "Grilled Cheese Sandwich", price: 80, image: "/images/food/grilled-cheese.jpg" },
+  { id: 4, name: "Paneer Tikka", price: 149, image: "/images/food/Paneer-Tikka-Featured-1.jpg" },
+  { id: 5, name: "Veg Spring Rolls", price: 110, image: "/images/food/vegspringroll.jpg" },
+  { id: 6, name: "Masala Papad", price: 49, image: "/images/food/masalapapad.jpg" },
+  { id: 7, name: "Cheese Garlic Bread", price: 120, image: "/images/food/Dominos-style-cheesy-garlic-bread-recipe.webp" },
+  { id: 8, name: "Veg Momos", price: 99, image: "/images/food/vegmomos.jpg" },
+  { id: 9, name: "Crispy Corn", price: 119, image: "/images/food/cripsycorn.jpg" },
+  { id: 10, name: "Hara Bhara Kebab", price: 129, image: "https://www.mymasalabox.in/wp-content/uploads/2021/01/hara-kebab.jpg" },
+
+  { id: 11, name: "Dal Tadka", price: 149, image: "/images/food/Dal-Tadka-1-2.jpg" },
+  { id: 12, name: "Paneer Butter Masala", price: 229, image: "/images/food/Paneer-Butter-Masala.jpg" },
+  { id: 13, name: "Schezwan Noodles", price: 169, image: "/images/food/veg-schezwan-hakka-noodles.png" },
+  { id: 14, name: "Butter Naan (2 pcs)", price: 49, image: "/images/food/Garlic-Butter-nan-recipe.jpg" },
+  { id: 15, name: "Veg Fried Rice", price: 159, image: "https://www.kannammacooks.com/wp-content/uploads/schezwan-veg-fried-rice-1.jpg" },
+  { id: 16, name: "Chole Bhature", price: 139, image: "/images/food/cholebhature.jpg" },
+  { id: 17, name: "Veg Biryani", price: 179, image: "/images/food/Vegetable-Dum-Biryani-5.jpg" },
+  { id: 18, name: "Shahi Paneer", price: 219, image: "https://bitesofindiaevan.com/wp-content/uploads/2025/01/shahi-paneer.png" },
+  { id: 19, name: "Masala Dosa", price: 119, image: "/images/food/masaladosa.jpg" },
+  { id: 20, name: "Pav Bhaji", price: 129, image: "/images/food/012023-pav-bhaji-lede.webp" },
+
+  { id: 21, name: "Mango Shake", price: 89, image: "/images/food/mango-milkshake2.webp" },
+  { id: 22, name: "Cappuccino", price: 120, image: "/images/food/cappuccino.webp" },
+  { id: 23, name: "Cold Coffee", price: 110, image: "https://mytastycurry.com/wp-content/uploads/2020/04/Cafe-style-cold-coffee-with-icecream.jpg" },
+  { id: 24, name: "Fresh Lime Soda", price: 59, image: "/images/food/SWEET-LIME-SODA.jpg" },
+  { id: 25, name: "Chocolate Milkshake", price: 119, image: "/images/food/chocolatemilkshake.jpg" },
+  { id: 26, name: "Strawberry Smoothie", price: 129, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUJInyCpZjLAube2BvvvG5CXip7AiZ6Aufi5CNO1szWJgXTwIglJIi8poM&s=10" },
+  { id: 27, name: "Masala Chai", price: 30, image: "/images/food/Masala-Chai-.jpg" },
+  { id: 28, name: "Iced Latte", price: 130, image: "/images/food/220629.iced_.latte_.vanilla-8882.webp" },
+  { id: 29, name: "Watermelon Juice", price: 79, image: "/images/food/watermelon-pineapple-juice.jpg" },
+  { id: 30, name: "Oreo Shake", price: 139, image: "https://bellyfull.net/wp-content/uploads/2020/07/Oreo-Milkshake-blog-3.jpg" },
+
+  { id: 31, name: "Gulab Jamun", price: 79, image: "/images/food/Gulab-Jamun.png" },
+  { id: 32, name: "Chocolate Lava Cake", price: 99, image: "/images/food/Chocolate-Lava-Cakes-10.jpg" },
+  { id: 33, name: "Vanilla Ice Cream", price: 50, image: "/images/food/classic-vanilla-ice-cream.jpg" },
+  { id: 34, name: "Brownie with Ice Cream", price: 129, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVuVM9kFxLjDERuC_n0EiSB_3VNMy27R_K9TsU0h2Rr7810C0jJN_3kInG&s=10" },
+  { id: 35, name: "Red Velvet Pastry", price: 89, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIgQsnjeJDjX4ZDVc60UUfPh8b7yYJjNQMeGjuFWtGyw&s=10" },
+  { id: 36, name: "Chocolate Donut", price: 69, image: "https://cdn.dotpe.in/longtail/item_thumbnails/7951447/VEnwtWXL-800-1066.webp" },
+  { id: 37, name: "Strawberry Cheesecake", price: 149, image: "https://www.piesandtacos.com/wp-content/uploads/2025/09/Strawberry-Cheesecake-55-scaled.jpg" },
+  { id: 38, name: "Chocolate Mousse", price: 99, image: "https://www.allrecipes.com/thmb/h1-rRJcI_8AMavPqqlBnwVIO3vA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/IMG_8145_Chocolate-Mousse-for-Beginners-4x3-cropped-757ae43035ff48cc8bc9ccffbd6cf3b7.jpg" },
+  { id: 39, name: "Rasmalai", price: 89, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1YkEcJmRmanZ9sE7vrjISQLeBfT4KibZSzPSwdwi1agoBY2vJ6p9lRzV0&s=10" },
+  { id: 40, name: "Butterscotch Ice Cream", price: 69, image: "https://www.cookwithmanali.com/wp-content/uploads/2014/11/Indian-Butterscotch-Ice-Cream-No-Churn.jpg" },
+];
+
+module.exports = menu;
